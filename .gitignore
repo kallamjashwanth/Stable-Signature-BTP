@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Large pretrained SD 2.1 checkpoint
+sd/stable-diffusion-2-1-base/v2-1_512-ema-pruned.ckpt
+
+# Unnecessary training weights
+src/loss/losses/weights/*.pth
+
+# Temporary files
+*.log
+.ipynb_checkpoints/
