@@ -57,7 +57,7 @@ if missing or unexpected:
 
 print("Loading Diffusers pipeline...")
 pipe = StableDiffusionPipeline.from_pretrained(
-    "sd2-community/stable-diffusion-2"
+    "manojb/stable-diffusion-2-1-base"
 ).to(device)
 original_vae_decode = pipe.vae.decode
 
@@ -66,9 +66,6 @@ for i, (prompt, seed) in enumerate(zip(prompts, seeds)):
     nw_path = os.path.join(nw_dir, filename)
     w_path = os.path.join(w_dir, filename)
 
-    if os.path.isfile(nw_path) and os.path.isfile(w_path):
-        print(f"Already generated; skipping {filename}")
-        continue
     print(f"\n[{i + 1}/10] Prompt: {prompt}")
     print(f"Seed: {seed}")
 
