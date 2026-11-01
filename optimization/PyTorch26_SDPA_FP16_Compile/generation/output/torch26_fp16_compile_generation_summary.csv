@@ -1,0 +1,7 @@
+Metric,Value
+Compilation and Warm-up Time (s),62.81129193305969
+First Compilation/Warm-up Time (s),61.86423921585083
+Second Warm-up Time (s),0.9470517635345459
+Average NW Generation Time (s/image),0.9456652879714966
+Maximum NW Peak Allocated VRAM (GB),8.404037952423096
+Maximum NW Peak Reserved VRAM (GB),9.564453125
