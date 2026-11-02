@@ -1,0 +1,2 @@
+N,Version,Time_per_image_s,Total_generation_time_s,Throughput_images_per_s,Average_VRAM_GiB,Peak_VRAM_GiB,Average_reserved_VRAM_GiB,Peak_reserved_VRAM_GiB,Model_size_MB,Average_GPU_power_W,Energy_per_image_J
+100,Original FP32 Baseline,9.078317265310325,907.8317265310325,0.11015257241792561,11.069334983825684,11.069334983825684,11.78076171875,11.78125,5239.89274597168,254.3314748953975,2308.9018196547263
