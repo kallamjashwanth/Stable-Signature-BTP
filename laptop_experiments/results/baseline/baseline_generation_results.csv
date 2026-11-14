@@ -1,0 +1,11 @@
+image_index,prompt_index,seed,generation_time_s,peak_allocated_vram_gib,peak_reserved_vram_gib,image_path
+0,0,42,61.79917690000002,1.358865737915039,1.888671875,laptop_experiments/baseline/results\imgs_w\img_0000.png
+1,1,43,61.653742100000045,1.358865737915039,1.888671875,laptop_experiments/baseline/results\imgs_w\img_0001.png
+2,2,44,61.20043799999985,1.358865737915039,1.888671875,laptop_experiments/baseline/results\imgs_w\img_0002.png
+3,3,45,61.98631980000005,1.358865737915039,1.888671875,laptop_experiments/baseline/results\imgs_w\img_0003.png
+4,4,46,61.210117900000114,1.358865737915039,1.888671875,laptop_experiments/baseline/results\imgs_w\img_0004.png
+5,5,47,61.02552719999994,1.358865737915039,1.888671875,laptop_experiments/baseline/results\imgs_w\img_0005.png
+6,6,48,61.301227400000016,1.358865737915039,1.888671875,laptop_experiments/baseline/results\imgs_w\img_0006.png
+7,7,49,61.960130400000025,1.358865737915039,1.888671875,laptop_experiments/baseline/results\imgs_w\img_0007.png
+8,8,50,62.191184399999884,1.358865737915039,1.888671875,laptop_experiments/baseline/results\imgs_w\img_0008.png
+9,9,51,62.31125329999986,1.358865737915039,1.888671875,laptop_experiments/baseline/results\imgs_w\img_0009.png

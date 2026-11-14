@@ -16,3 +16,10 @@ src/loss/losses/weights/*.pth
 # Temporary files
 *.log
 .ipynb_checkpoints/
+
+# Large model checkpoints
+*.pth
+*.ckpt
+
+# Local experiment outputs
+laptop_experiments/*/results/

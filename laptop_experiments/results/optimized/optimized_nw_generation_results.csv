@@ -1,0 +1,11 @@
+image,seed,prompt,generation_time_sec,peak_allocated_vram_gb,peak_reserved_vram_gb,image_path
+0,42,A golden retriever running through a green meadow on a sunny day,33.177872500000376,1.0127105712890625,1.0234375,E:\Stable-Signature-Results\optimized\imgs_nw\img_0000.png
+1,43,A small wooden cabin beside a peaceful lake surrounded by mountains,33.89995420000014,1.0127105712890625,1.0234375,E:\Stable-Signature-Results\optimized\imgs_nw\img_0001.png
+2,44,A futuristic city skyline at night with glowing neon lights,34.63426240000081,1.0127105712890625,1.0234375,E:\Stable-Signature-Results\optimized\imgs_nw\img_0002.png
+3,45,A beautiful waterfall flowing through a dense tropical forest,33.62934990000031,1.0127105712890625,1.0234375,E:\Stable-Signature-Results\optimized\imgs_nw\img_0003.png
+4,46,A red sports car driving along a winding coastal road,33.62661200000002,1.0127105712890625,1.0234375,E:\Stable-Signature-Results\optimized\imgs_nw\img_0004.png
+5,47,A colorful hot air balloon floating above the clouds,34.251117499999964,1.0127105712890625,1.0234375,E:\Stable-Signature-Results\optimized\imgs_nw\img_0005.png
+6,48,A majestic lion resting on a rock in the African savanna,34.27211180000086,1.0127105712890625,1.0234375,E:\Stable-Signature-Results\optimized\imgs_nw\img_0006.png
+7,49,A traditional Japanese garden with cherry blossoms in spring,34.11564569999973,1.0127105712890625,1.0234375,E:\Stable-Signature-Results\optimized\imgs_nw\img_0007.png
+8,50,A snow-covered village illuminated by warm street lights,33.578319200001715,1.0127105712890625,1.0234375,E:\Stable-Signature-Results\optimized\imgs_nw\img_0008.png
+9,51,A sailboat moving across a calm blue ocean at sunset,33.56088110000019,1.0127105712890625,1.0234375,E:\Stable-Signature-Results\optimized\imgs_nw\img_0009.png
