@@ -1,0 +1,6 @@
+Metric,Value
+Number_of_Images,10
+Average_Extraction_Time_s,0.04801305949995367
+Maximum_Peak_Allocated_VRAM_GB,0.1373615264892578
+Maximum_Peak_Reserved_VRAM_GB,0.146484375
+Average_Bit_Accuracy_Percent,98.54166666666666
